@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyApplication</string>
+    <string name="go_see_webpage">Go see webpage</string>
+    <string name="checkout_diff_activity">Checkout Diff Activity</string>
+</resources>
